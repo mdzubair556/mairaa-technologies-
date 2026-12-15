@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F1EEE8"/>
+  <rect x="56" y="54" width="380" height="392" rx="18" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.1"/>
+  <text x="88" y="96" fill="#8F744C" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="2">BRAND IDENTITY BOOK</text>
+  <text x="88" y="168" fill="#252525" font-family="system-ui, sans-serif" font-size="56" font-weight="700">Aa Bb</text>
+  <text x="88" y="202" fill="#77746F" font-family="system-ui, sans-serif" font-size="12">Plus Jakarta Sans &amp; Manrope Editorial System</text>
+  <line x1="88" y1="230" x2="404" y2="230" stroke="#252525" stroke-opacity="0.08"/>
+
+  <rect x="88" y="256" width="68" height="90" rx="10" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.12"/>
+  <text x="96" y="334" fill="#77746F" font-family="monospace" font-size="9">#FAF9F6</text>
+  <rect x="170" y="256" width="68" height="90" rx="10" fill="#252525"/>
+  <text x="178" y="334" fill="#FFFFFF" font-family="monospace" font-size="9">#252525</text>
+  <rect x="252" y="256" width="68" height="90" rx="10" fill="#B69A70"/>
+  <text x="260" y="334" fill="#FFFFFF" font-family="monospace" font-size="9">#B69A70</text>
+  <rect x="334" y="256" width="68" height="90" rx="10" fill="#DCE8F2"/>
+  <text x="342" y="334" fill="#252525" font-family="monospace" font-size="9">#DCE8F2</text>
+
+  <text x="88" y="394" fill="#252525" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Grid Ratio 1.618 • Foil &amp; Print Ready</text>
+
+  <rect x="462" y="54" width="282" height="186" rx="18" fill="#252525"/>
+  <text x="494" y="94" fill="#B69A70" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="2">PRIMARY WORDMARK</text>
+  <text x="494" y="152" fill="#FAF9F6" font-family="system-ui, sans-serif" font-size="30" font-weight="700" letter-spacing="4">KINETIX</text>
+  <text x="494" y="178" fill="#B69A70" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2">STUDIO &amp; SYSTEMS</text>
+
+  <rect x="462" y="260" width="282" height="186" rx="18" fill="#FFFFFF" stroke="#B69A70" stroke-opacity="0.5"/>
+  <text x="494" y="298" fill="#77746F" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1.8">SOCIAL &amp; REEL KIT</text>
+  <rect x="494" y="320" width="102" height="96" rx="10" fill="#F1EEE8"/>
+  <rect x="612" y="320" width="102" height="96" rx="10" fill="#DCE8F2" fill-opacity="0.6"/>
+  <circle cx="545" cy="368" r="18" fill="#B69A70" fill-opacity="0.35"/>
+  <rect x="630" y="346" width="66" height="8" rx="4" fill="#252525"/>
+  <rect x="630" y="364" width="46" height="6" rx="3" fill="#77746F"/>
+</svg>

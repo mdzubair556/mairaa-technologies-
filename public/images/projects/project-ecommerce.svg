@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F1EEE8"/>
+  <rect x="44" y="42" width="712" height="416" rx="20" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.1"/>
+  <rect x="44" y="42" width="712" height="48" rx="20" fill="#FAF9F6"/>
+  <rect x="44" y="74" width="712" height="16" fill="#FAF9F6"/>
+  <line x1="44" y1="90" x2="756" y2="90" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="72" y="70" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="2">VELOCE ATELIER</text>
+  <rect x="580" y="56" width="144" height="22" rx="11" fill="#252525"/>
+  <text x="614" y="71" fill="#FAF9F6" font-family="system-ui, sans-serif" font-size="10" font-weight="600">BAG (2 ITEMS)</text>
+
+  <rect x="70" y="114" width="210" height="318" rx="14" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <rect x="86" y="130" width="178" height="170" rx="10" fill="#DCE8F2" fill-opacity="0.6"/>
+  <rect x="142" y="168" width="66" height="96" rx="22" fill="#FFFFFF" stroke="#B69A70" stroke-width="1.5"/>
+  <rect x="158" y="154" width="34" height="16" rx="4" fill="#B69A70"/>
+  <text x="86" y="330" fill="#252525" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Ceramic Stoneware Set</text>
+  <text x="86" y="350" fill="#77746F" font-family="system-ui, sans-serif" font-size="11">Matte Ivory • In Stock (24)</text>
+  <text x="86" y="382" fill="#252525" font-family="system-ui, sans-serif" font-size="16" font-weight="700">$148.00</text>
+  <rect x="86" y="396" width="178" height="24" rx="12" fill="#252525"/>
+  <text x="144" y="412" fill="#FAF9F6" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Add to Bag</text>
+
+  <rect x="300" y="114" width="210" height="318" rx="14" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <rect x="316" y="130" width="178" height="170" rx="10" fill="#F1EEE8"/>
+  <circle cx="405" cy="215" r="46" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.14"/>
+  <circle cx="405" cy="215" r="24" fill="#B69A70" fill-opacity="0.28"/>
+  <text x="316" y="330" fill="#252525" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Botanical Oil Elixir</text>
+  <text x="316" y="350" fill="#77746F" font-family="system-ui, sans-serif" font-size="11">50ml Glass • Ready to Ship</text>
+  <text x="316" y="382" fill="#252525" font-family="system-ui, sans-serif" font-size="16" font-weight="700">$86.00</text>
+  <rect x="316" y="396" width="178" height="24" rx="12" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.2"/>
+  <text x="372" y="412" fill="#252525" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Quick View</text>
+
+  <rect x="530" y="114" width="202" height="318" rx="14" fill="#FAF9F6" stroke="#B69A70" stroke-opacity="0.5"/>
+  <text x="550" y="142" fill="#8F744C" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">EXPRESS CHECKOUT</text>
+  <line x1="550" y1="158" x2="712" y2="158" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="550" y="184" fill="#252525" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Subtotal</text>
+  <text x="668" y="184" fill="#252525" font-family="system-ui, sans-serif" font-size="12" font-weight="700">$234.00</text>
+  <text x="550" y="208" fill="#77746F" font-family="system-ui, sans-serif" font-size="11">Shipping</text>
+  <text x="646" y="208" fill="#77746F" font-family="system-ui, sans-serif" font-size="11">Complimentary</text>
+  <rect x="550" y="232" width="162" height="34" rx="8" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.1"/>
+  <text x="564" y="253" fill="#252525" font-family="system-ui, sans-serif" font-size="10" font-weight="600">UPI / Stripe / Razorpay</text>
+  <rect x="550" y="280" width="162" height="58" rx="10" fill="#DCE8F2" fill-opacity="0.6"/>
+  <text x="564" y="304" fill="#2C4356" font-family="system-ui, sans-serif" font-size="10" font-weight="700">Live Warehouse Sync</text>
+  <text x="564" y="322" fill="#5D5A55" font-family="system-ui, sans-serif" font-size="10">Inventory locked in 12ms</text>
+  <rect x="550" y="374" width="162" height="38" rx="19" fill="#B69A70"/>
+  <text x="582" y="397" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Complete Order</text>
+</svg>

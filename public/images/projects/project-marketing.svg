@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F1EEE8"/>
+  <rect x="44" y="42" width="712" height="416" rx="20" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.1"/>
+  <rect x="44" y="42" width="712" height="48" rx="20" fill="#FAF9F6"/>
+  <rect x="44" y="74" width="712" height="16" fill="#FAF9F6"/>
+  <line x1="44" y1="90" x2="756" y2="90" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="72" y="70" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">ELEVATEGROWTH • ATTRIBUTION &amp; ROAS</text>
+
+  <rect x="68" y="114" width="210" height="96" rx="12" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="86" y="140" fill="#77746F" font-family="system-ui, sans-serif" font-size="10" font-weight="600">BLENDED ROAS</text>
+  <text x="86" y="178" fill="#252525" font-family="system-ui, sans-serif" font-size="26" font-weight="700">4.6x</text>
+
+  <rect x="294" y="114" width="210" height="96" rx="12" fill="#DCE8F2" fill-opacity="0.6"/>
+  <text x="312" y="140" fill="#2C4356" font-family="system-ui, sans-serif" font-size="10" font-weight="600">QUALIFIED LEADS</text>
+  <text x="312" y="178" fill="#252525" font-family="system-ui, sans-serif" font-size="26" font-weight="700">+168%</text>
+
+  <rect x="520" y="114" width="212" height="96" rx="12" fill="#FAF9F6" stroke="#B69A70" stroke-opacity="0.5"/>
+  <text x="538" y="140" fill="#8F744C" font-family="system-ui, sans-serif" font-size="10" font-weight="600">ORGANIC SEARCH</text>
+  <text x="538" y="178" fill="#252525" font-family="system-ui, sans-serif" font-size="26" font-weight="700">38.4K</text>
+
+  <rect x="68" y="228" width="436" height="204" rx="14" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="90" y="256" fill="#252525" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Channel Acquisition Velocity</text>
+  <rect x="100" y="346" width="38" height="62" rx="6" fill="#DCE8F2"/>
+  <rect x="158" y="324" width="38" height="84" rx="6" fill="#DCE8F2"/>
+  <rect x="216" y="302" width="38" height="106" rx="6" fill="#B69A70" fill-opacity="0.65"/>
+  <rect x="274" y="286" width="38" height="122" rx="6" fill="#B69A70"/>
+  <rect x="332" y="274" width="38" height="134" rx="6" fill="#252525"/>
+  <rect x="390" y="258" width="38" height="150" rx="6" fill="#252525"/>
+
+  <rect x="522" y="228" width="210" height="204" rx="14" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="542" y="256" fill="#252525" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Active Channels</text>
+  <rect x="542" y="280" width="170" height="36" rx="8" fill="#FFFFFF"/>
+  <text x="556" y="302" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Google Search Ads</text>
+  <rect x="542" y="326" width="170" height="36" rx="8" fill="#FFFFFF"/>
+  <text x="556" y="348" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Meta CAPI Funnels</text>
+  <rect x="542" y="372" width="170" height="36" rx="8" fill="#FFFFFF"/>
+  <text x="556" y="394" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Technical SEO</text>
+</svg>

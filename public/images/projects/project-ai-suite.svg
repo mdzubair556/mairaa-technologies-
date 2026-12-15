@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F1EEE8"/>
+  <rect x="44" y="42" width="712" height="416" rx="20" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.1"/>
+  <rect x="44" y="42" width="712" height="48" rx="20" fill="#FAF9F6"/>
+  <rect x="44" y="74" width="712" height="16" fill="#FAF9F6"/>
+  <line x1="44" y1="90" x2="756" y2="90" stroke="#252525" stroke-opacity="0.08"/>
+  <circle cx="74" cy="66" r="5" fill="#B69A70"/>
+  <circle cx="92" cy="66" r="5" fill="#DCE8F2"/>
+  <circle cx="110" cy="66" r="5" fill="#E2DDD3"/>
+  <text x="136" y="70" fill="#77746F" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5">NEXAFLOW • AI WORKFLOW &amp; CRM TRIAGE</text>
+
+  <rect x="68" y="114" width="204" height="318" rx="14" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <rect x="86" y="134" width="168" height="42" rx="10" fill="#FFFFFF" stroke="#B69A70" stroke-opacity="0.55"/>
+  <circle cx="106" cy="155" r="9" fill="#B69A70" fill-opacity="0.22"/>
+  <rect x="124" y="148" width="98" height="7" rx="3.5" fill="#252525"/>
+  <rect x="124" y="161" width="64" height="5" rx="2.5" fill="#77746F"/>
+
+  <rect x="86" y="190" width="168" height="42" rx="10" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.06"/>
+  <circle cx="106" cy="211" r="9" fill="#DCE8F2"/>
+  <rect x="124" y="204" width="90" height="7" rx="3.5" fill="#252525" fill-opacity="0.75"/>
+  <rect x="124" y="217" width="72" height="5" rx="2.5" fill="#77746F" fill-opacity="0.65"/>
+
+  <rect x="86" y="246" width="168" height="42" rx="10" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.06"/>
+  <circle cx="106" cy="267" r="9" fill="#F1EEE8"/>
+  <rect x="124" y="260" width="104" height="7" rx="3.5" fill="#252525" fill-opacity="0.75"/>
+  <rect x="124" y="273" width="58" height="5" rx="2.5" fill="#77746F" fill-opacity="0.65"/>
+
+  <rect x="86" y="316" width="168" height="96" rx="12" fill="#DCE8F2" fill-opacity="0.65"/>
+  <text x="102" y="342" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Automated Routing</text>
+  <text x="102" y="366" fill="#252525" font-family="system-ui, sans-serif" font-size="24" font-weight="700">94.8%</text>
+  <text x="102" y="388" fill="#5D5A55" font-family="system-ui, sans-serif" font-size="10">First-contact resolution</text>
+
+  <rect x="292" y="114" width="440" height="170" rx="14" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="316" y="142" fill="#77746F" font-family="system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">INTENT ORCHESTRATION PIPELINE</text>
+  <path d="M320 248 C382 198, 434 222, 496 178 C558 134, 622 184, 700 144" stroke="#B69A70" stroke-width="3" stroke-linecap="round"/>
+  <path d="M320 248 C382 198, 434 222, 496 178 C558 134, 622 184, 700 144 L700 264 L320 264 Z" fill="#B69A70" fill-opacity="0.1"/>
+  <circle cx="496" cy="178" r="5" fill="#252525" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="700" cy="144" r="5" fill="#B69A70" stroke="#FFFFFF" stroke-width="2"/>
+
+  <rect x="292" y="302" width="210" height="130" rx="14" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.08"/>
+  <rect x="314" y="324" width="76" height="22" rx="11" fill="#F1EEE8"/>
+  <text x="328" y="339" fill="#8F744C" font-family="system-ui, sans-serif" font-size="10" font-weight="600">WhatsApp</text>
+  <text x="314" y="376" fill="#252525" font-family="system-ui, sans-serif" font-size="20" font-weight="700">&lt; 1.8 sec</text>
+  <text x="314" y="398" fill="#77746F" font-family="system-ui, sans-serif" font-size="11">Median AI triage latency</text>
+
+  <rect x="522" y="302" width="210" height="130" rx="14" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.08"/>
+  <rect x="544" y="324" width="84" height="22" rx="11" fill="#DCE8F2"/>
+  <text x="557" y="339" fill="#2C4356" font-family="system-ui, sans-serif" font-size="10" font-weight="600">CRM Sync</text>
+  <text x="544" y="376" fill="#252525" font-family="system-ui, sans-serif" font-size="20" font-weight="700">100% Audit</text>
+  <text x="544" y="398" fill="#77746F" font-family="system-ui, sans-serif" font-size="11">Qualified leads logged</text>
+</svg>

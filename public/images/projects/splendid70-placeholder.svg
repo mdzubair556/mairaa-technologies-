@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#F1EEE8"/>
+  <rect x="40" y="36" width="880" height="528" rx="22" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.12"/>
+  <text x="72" y="76" fill="#8F744C" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">PROJECT 05 • SPLENDID70 APARTMENTS — REAL ESTATE DIGITAL MARKETING</text>
+  <rect x="772" y="54" width="116" height="26" rx="13" fill="#DCE8F2"/>
+  <text x="795" y="71" fill="#2C4356" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1">COMPLETED</text>
+  <line x1="72" y1="98" x2="888" y2="98" stroke="#252525" stroke-opacity="0.08"/>
+
+  <rect x="72" y="124" width="816" height="408" rx="18" fill="#FAF9F6" stroke="#B69A70" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <rect x="315" y="214" width="330" height="34" rx="17" fill="#F1EEE8"/>
+  <text x="480" y="235" text-anchor="middle" fill="#8F744C" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">CAMPAIGN ASSET PLACEHOLDER</text>
+  <text x="480" y="292" text-anchor="middle" fill="#252525" font-family="system-ui, sans-serif" font-size="30" font-weight="700">SPLENDID70 Apartments</text>
+  <text x="480" y="326" text-anchor="middle" fill="#5D5A55" font-family="system-ui, sans-serif" font-size="14">Real Estate Digital Marketing, Online Promotions &amp; Creative Content</text>
+  <rect x="210" y="358" width="540" height="58" rx="12" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="480" y="383" text-anchor="middle" fill="#252525" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Replace with real SPLENDID70 apartment visuals &amp; promotional campaign creatives</text>
+  <text x="480" y="403" text-anchor="middle" fill="#77746F" font-family="monospace" font-size="11">/public/images/projects/splendid70-placeholder.svg</text>
+</svg>

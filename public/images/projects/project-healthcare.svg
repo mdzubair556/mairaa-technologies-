@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F1EEE8"/>
+  <rect x="44" y="42" width="490" height="416" rx="20" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.1"/>
+  <rect x="44" y="42" width="490" height="48" rx="20" fill="#FAF9F6"/>
+  <rect x="44" y="74" width="490" height="16" fill="#FAF9F6"/>
+  <line x1="44" y1="90" x2="534" y2="90" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="70" y="70" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">AETHERCARE • PATIENT PORTAL</text>
+
+  <rect x="70" y="114" width="438" height="94" rx="14" fill="#DCE8F2" fill-opacity="0.55"/>
+  <text x="92" y="144" fill="#2C4356" font-family="system-ui, sans-serif" font-size="10" font-weight="700">NEXT CONSULTATION</text>
+  <text x="92" y="172" fill="#252525" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Dr. Meera Nair — Cardiology</text>
+  <text x="92" y="192" fill="#5D5A55" font-family="system-ui, sans-serif" font-size="11">Tomorrow, 10:30 AM • WhatsApp Reminder Active</text>
+
+  <rect x="70" y="226" width="210" height="206" rx="14" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="90" y="254" fill="#77746F" font-family="system-ui, sans-serif" font-size="10" font-weight="600">AVAILABLE SLOTS</text>
+  <rect x="90" y="274" width="170" height="34" rx="8" fill="#FFFFFF" stroke="#B69A70"/>
+  <text x="116" y="295" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="600">10:30 AM • Confirmed</text>
+  <rect x="90" y="320" width="170" height="34" rx="8" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="116" y="341" fill="#77746F" font-family="system-ui, sans-serif" font-size="11">11:45 AM • Open</text>
+  <rect x="90" y="366" width="170" height="34" rx="8" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="116" y="387" fill="#77746F" font-family="system-ui, sans-serif" font-size="11">02:15 PM • Open</text>
+
+  <rect x="298" y="226" width="210" height="206" rx="14" fill="#FAF9F6" stroke="#252525" stroke-opacity="0.08"/>
+  <text x="318" y="254" fill="#77746F" font-family="system-ui, sans-serif" font-size="10" font-weight="600">CLINICAL RECORDS</text>
+  <rect x="318" y="276" width="170" height="44" rx="8" fill="#FFFFFF"/>
+  <text x="332" y="296" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Lab Panel Summary</text>
+  <text x="332" y="311" fill="#8F744C" font-family="system-ui, sans-serif" font-size="10">Encrypted PDF</text>
+  <rect x="318" y="332" width="170" height="44" rx="8" fill="#FFFFFF"/>
+  <text x="332" y="352" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Digital Prescription</text>
+  <text x="332" y="367" fill="#77746F" font-family="system-ui, sans-serif" font-size="10">Verified &amp; Signed</text>
+
+  <rect x="558" y="42" width="198" height="416" rx="28" fill="#252525"/>
+  <rect x="570" y="56" width="174" height="388" rx="20" fill="#FAF9F6"/>
+  <rect x="626" y="66" width="62" height="6" rx="3" fill="#252525" fill-opacity="0.18"/>
+  <text x="588" y="106" fill="#8F744C" font-family="system-ui, sans-serif" font-size="10" font-weight="700">ANDROID APP</text>
+  <text x="588" y="130" fill="#252525" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Patient Pass</text>
+  <rect x="588" y="152" width="138" height="106" rx="14" fill="#FFFFFF" stroke="#252525" stroke-opacity="0.08"/>
+  <rect x="604" y="170" width="106" height="10" rx="5" fill="#252525"/>
+  <rect x="604" y="190" width="76" height="7" rx="3.5" fill="#77746F"/>
+  <rect x="604" y="216" width="106" height="24" rx="12" fill="#DCE8F2"/>
+  <rect x="588" y="276" width="138" height="140" rx="14" fill="#F1EEE8"/>
+  <text x="604" y="308" fill="#252525" font-family="system-ui, sans-serif" font-size="11" font-weight="700">99.9% Uptime</text>
+  <text x="604" y="328" fill="#5D5A55" font-family="system-ui, sans-serif" font-size="10">Synced with Web</text>
+  <rect x="604" y="366" width="106" height="32" rx="16" fill="#252525"/>
+  <text x="626" y="386" fill="#FAF9F6" font-family="system-ui, sans-serif" font-size="10" font-weight="600">Check In</text>
+</svg>
