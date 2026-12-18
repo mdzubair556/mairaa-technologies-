@@ -2,7 +2,7 @@ export function buildWhatsAppUrl(
   phoneDigits: string,
   customMessage?: string
 ): string {
-  const cleaned = (phoneDigits || "919000000000").replace(/\D/g, "") || "919000000000";
+  const cleaned = (phoneDigits || "917569375099").replace(/\D/g, "") || "917569375099";
   const message =
     customMessage ||
     "Hello Mairaa Technologies, I would like to discuss a digital solution / project enquiry with your team.";

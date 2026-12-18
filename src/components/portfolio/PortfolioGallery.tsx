@@ -4,7 +4,11 @@ import { ArrowRight, CheckCircle2, Clock, ExternalLink, Layers, Search, X } from
 import Image from "next/image";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { BrandingClientsVisual } from "@/components/portfolio/BrandingClientsVisual";
+import {
+  BrandingClientsVisual,
+  BrandLogoBadge,
+  isSingleBrandLogoProject,
+} from "@/components/portfolio/BrandingClientsVisual";
 import { cn } from "@/lib/utils";
 import type { Project } from "@/types";
 
@@ -96,6 +100,7 @@ export function PortfolioGallery({
         <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
           {filtered.map((project, idx) => {
             const isOngoing = project.status === "ongoing";
+            const inlineLogo = isSingleBrandLogoProject(project);
             return (
               <article
                 key={project.id || project.slug}
@@ -106,53 +111,55 @@ export function PortfolioGallery({
                     : "editorial-surface editorial-surface-hover"
                 )}
               >
-                <div className="border-b border-[#252525]/8 bg-[#F1EEE8]">
-                  {project.client_brands && project.client_brands.length > 0 ? (
-                    <BrandingClientsVisual project={project} compact />
-                  ) : project.live_url ? (
-                    <a
-                      href={project.live_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`Open ${project.title} live website`}
-                      className="editorial-image-zoom relative block aspect-[16/10] w-full overflow-hidden bg-white"
-                    >
-                      <Image
-                        src={
-                          project.image_url ||
-                          "/images/projects/zaaluxe-placeholder.svg"
-                        }
-                        alt={project.title}
-                        fill
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className="object-contain object-center"
-                      />
-                    </a>
-                  ) : (
-                    <div
-                      className={`editorial-image-zoom relative aspect-[16/10] w-full overflow-hidden ${
-                        project.image_url && !project.image_url.endsWith(".svg")
-                          ? "bg-[#FAF9F6]"
-                          : "bg-[#F1EEE8]"
-                      }`}
-                    >
-                      <Image
-                        src={
-                          project.image_url ||
-                          "/images/projects/zaaluxe-placeholder.svg"
-                        }
-                        alt={project.title}
-                        fill
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                        className={
+                {!inlineLogo && (
+                  <div className="border-b border-[#252525]/8 bg-[#F1EEE8]">
+                    {project.client_brands && project.client_brands.length > 0 ? (
+                      <BrandingClientsVisual project={project} compact />
+                    ) : project.live_url ? (
+                      <a
+                        href={project.live_url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Open ${project.title} live website`}
+                        className="editorial-image-zoom relative block aspect-[16/10] w-full overflow-hidden bg-white"
+                      >
+                        <Image
+                          src={
+                            project.image_url ||
+                            "/images/projects/zaaluxe-placeholder.svg"
+                          }
+                          alt={project.title}
+                          fill
+                          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                          className="object-contain object-center"
+                        />
+                      </a>
+                    ) : (
+                      <div
+                        className={`editorial-image-zoom relative aspect-[16/10] w-full overflow-hidden ${
                           project.image_url && !project.image_url.endsWith(".svg")
-                            ? "object-contain object-center p-5"
-                            : "object-cover object-center"
-                        }
-                      />
-                    </div>
-                  )}
-                </div>
+                            ? "bg-[#FAF9F6]"
+                            : "bg-[#F1EEE8]"
+                        }`}
+                      >
+                        <Image
+                          src={
+                            project.image_url ||
+                            "/images/projects/zaaluxe-placeholder.svg"
+                          }
+                          alt={project.title}
+                          fill
+                          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                          className={
+                            project.image_url && !project.image_url.endsWith(".svg")
+                              ? "object-contain object-center p-5"
+                              : "object-cover object-center"
+                          }
+                        />
+                      </div>
+                    )}
+                  </div>
+                )}
 
                 <div className="flex flex-1 flex-col justify-between p-6">
                   <div>
@@ -182,40 +189,63 @@ export function PortfolioGallery({
                       </span>
                     </div>
 
-                    <p className="mt-2 text-xs font-medium text-[#77746F]">
-                      {project.category}
-                    </p>
+                    {inlineLogo ? (
+                      <div className="mt-4 flex items-start gap-4">
+                        <BrandLogoBadge
+                          src={project.image_url}
+                          alt={project.title}
+                          compact
+                        />
+                        <div className="min-w-0 flex-1">
+                          <p className="text-xs font-medium text-[#77746F]">
+                            {project.category}
+                          </p>
+                          <h2 className="mt-1 font-display text-xl font-semibold text-[#252525]">
+                            {project.title}
+                          </h2>
+                          <p className="mt-2 text-sm leading-relaxed text-[#5D5A55]">
+                            {project.short_description}
+                          </p>
+                        </div>
+                      </div>
+                    ) : (
+                      <>
+                        <p className="mt-2 text-xs font-medium text-[#77746F]">
+                          {project.category}
+                        </p>
 
-                    <h2 className="mt-1 font-display text-xl font-semibold text-[#252525]">
-                      {project.live_url ? (
-                        <a
-                          href={project.live_url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 transition-colors hover:text-[#8F744C]"
-                        >
-                          {project.title}
-                          <ExternalLink className="h-4 w-4 text-[#B69A70]" />
-                        </a>
-                      ) : (
-                        project.title
-                      )}
-                    </h2>
-                    {project.live_url && (
-                      <a
-                        href={project.live_url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-1.5 inline-flex items-center gap-1.5 text-xs font-medium text-[#8F744C] underline decoration-[#B69A70]/60 underline-offset-4 hover:text-[#252525]"
-                      >
-                        {project.live_url}
-                        <ExternalLink className="h-3 w-3" />
-                      </a>
+                        <h2 className="mt-1 font-display text-xl font-semibold text-[#252525]">
+                          {project.live_url ? (
+                            <a
+                              href={project.live_url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 transition-colors hover:text-[#8F744C]"
+                            >
+                              {project.title}
+                              <ExternalLink className="h-4 w-4 text-[#B69A70]" />
+                            </a>
+                          ) : (
+                            project.title
+                          )}
+                        </h2>
+                        {project.live_url && (
+                          <a
+                            href={project.live_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-1.5 inline-flex items-center gap-1.5 text-xs font-medium text-[#8F744C] underline decoration-[#B69A70]/60 underline-offset-4 hover:text-[#252525]"
+                          >
+                            {project.live_url}
+                            <ExternalLink className="h-3 w-3" />
+                          </a>
+                        )}
+
+                        <p className="mt-2.5 text-sm leading-relaxed text-[#5D5A55]">
+                          {project.short_description}
+                        </p>
+                      </>
                     )}
-
-                    <p className="mt-2.5 text-sm leading-relaxed text-[#5D5A55]">
-                      {project.short_description}
-                    </p>
 
                     {project.deliverables && project.deliverables.length > 0 && (
                       <ul className="mt-4 space-y-1.5 border-t border-[#252525]/8 pt-3.5 text-xs text-[#3F3D3A]">
@@ -297,34 +327,56 @@ export function PortfolioGallery({
               </span>
             </div>
 
-            <h3
-              id="project-modal-title"
-              className="mt-4 font-display text-2xl font-semibold text-[#252525]"
-            >
-              {activeProject.title}
-            </h3>
-
-            <div className="relative mt-5 aspect-[16/10] w-full overflow-hidden rounded-2xl border border-[#252525]/10 bg-white">
-              {activeProject.client_brands &&
-              activeProject.client_brands.length > 0 ? (
-                <BrandingClientsVisual project={activeProject} />
-              ) : (
-                <Image
-                  src={
-                    activeProject.image_url ||
-                    "/images/projects/zaaluxe-placeholder.svg"
-                  }
+            {isSingleBrandLogoProject(activeProject) ? (
+              <div className="mt-5 flex flex-col gap-4 rounded-2xl border border-[#252525]/10 bg-white p-5 sm:flex-row sm:items-start sm:gap-5">
+                <BrandLogoBadge
+                  src={activeProject.image_url}
                   alt={activeProject.title}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 672px"
-                  className="object-contain"
                 />
-              )}
-            </div>
+                <div className="min-w-0 flex-1">
+                  <h3
+                    id="project-modal-title"
+                    className="font-display text-2xl font-semibold text-[#252525]"
+                  >
+                    {activeProject.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#5D5A55]">
+                    {activeProject.full_description || activeProject.short_description}
+                  </p>
+                </div>
+              </div>
+            ) : (
+              <>
+                <h3
+                  id="project-modal-title"
+                  className="mt-4 font-display text-2xl font-semibold text-[#252525]"
+                >
+                  {activeProject.title}
+                </h3>
 
-            <p className="mt-5 text-sm leading-relaxed text-[#5D5A55]">
-              {activeProject.full_description || activeProject.short_description}
-            </p>
+                <div className="relative mt-5 aspect-[16/10] w-full overflow-hidden rounded-2xl border border-[#252525]/10 bg-white">
+                  {activeProject.client_brands &&
+                  activeProject.client_brands.length > 0 ? (
+                    <BrandingClientsVisual project={activeProject} />
+                  ) : (
+                    <Image
+                      src={
+                        activeProject.image_url ||
+                        "/images/projects/zaaluxe-placeholder.svg"
+                      }
+                      alt={activeProject.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 672px"
+                      className="object-contain"
+                    />
+                  )}
+                </div>
+
+                <p className="mt-5 text-sm leading-relaxed text-[#5D5A55]">
+                  {activeProject.full_description || activeProject.short_description}
+                </p>
+              </>
+            )}
 
             {activeProject.deliverables &&
               activeProject.deliverables.length > 0 && (

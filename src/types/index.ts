@@ -132,14 +132,3 @@ export interface IndustryItem {
   recommended_services: string[];
   icon_name: string;
 }
-
-export interface PricingTier {
-  id: string;
-  name: string;
-  subtitle: string;
-  monthlyPrice: string;
-  projectPrice: string;
-  highlighted?: boolean;
-  features: string[];
-  ctaLabel: string;
-}

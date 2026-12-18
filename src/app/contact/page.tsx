@@ -18,9 +18,9 @@ export const metadata: Metadata = {
 export default async function ContactPage({
   searchParams,
 }: {
-  searchParams: Promise<{ service?: string; budget?: string }>;
+  searchParams: Promise<{ service?: string }>;
 }) {
-  const [{ service, budget }, services, settings] = await Promise.all([
+  const [{ service }, services, settings] = await Promise.all([
     searchParams,
     getPublishedServices(),
     getSiteSettings(),
@@ -158,7 +158,6 @@ export default async function ContactPage({
                 services={services}
                 whatsappNumber={settings.whatsapp_number}
                 initialService={service}
-                initialBudget={budget}
               />
             </div>
           </div>

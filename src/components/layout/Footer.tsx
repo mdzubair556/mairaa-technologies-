@@ -9,7 +9,6 @@ const QUICK_LINKS = [
   { label: "About Studio", href: "/about" },
   { label: "Our Work", href: "/#our-work" },
   { label: "Industries We Serve", href: "/industries" },
-  { label: "Pricing", href: "/pricing" },
   { label: "Contact Us", href: "/contact" },
 ];
 

@@ -4,7 +4,11 @@ import { ArrowRight, ArrowUpRight, CheckCircle2, Clock, ExternalLink, Layers } f
 import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/animations/Reveal";
-import { BrandingClientsVisual } from "@/components/portfolio/BrandingClientsVisual";
+import {
+  BrandingClientsVisual,
+  BrandLogoBadge,
+  isSingleBrandLogoProject,
+} from "@/components/portfolio/BrandingClientsVisual";
 import type { Project } from "@/types";
 
 function StatusBadge({ status }: { status?: "completed" | "ongoing" }) {
@@ -111,6 +115,109 @@ function ProjectActions({ project }: { project: Project }) {
   );
 }
 
+function PairedProjectCard({
+  project,
+  num,
+  delay,
+}: {
+  project: Project;
+  num: string;
+  delay: number;
+}) {
+  const inlineLogo = isSingleBrandLogoProject(project);
+  const isOngoing = project.status === "ongoing";
+
+  return (
+    <Reveal delay={delay} className="lg:col-span-6 flex">
+      <article
+        className={
+          isOngoing
+            ? "group flex w-full flex-col overflow-hidden rounded-3xl border border-[#B69A70]/65 bg-white shadow-[0_18px_46px_-28px_rgba(37,37,37,0.2)] transition-all duration-300 hover:border-[#B69A70]"
+            : "group editorial-surface editorial-surface-hover flex w-full flex-col overflow-hidden rounded-3xl"
+        }
+      >
+        {!inlineLogo && (
+          <div
+            className={
+              isOngoing
+                ? "border-b border-[#B69A70]/25"
+                : "border-b border-[#252525]/8"
+            }
+          >
+            <ProjectVisual
+              project={project}
+              sizes="(max-width: 1024px) 100vw, 50vw"
+            />
+          </div>
+        )}
+
+        <div className="flex flex-1 flex-col justify-between p-7">
+          <div className="space-y-4">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8F744C]">
+                Project {num}
+              </span>
+              <StatusBadge status={project.status} />
+            </div>
+
+            {inlineLogo ? (
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-5">
+                <BrandLogoBadge
+                  src={project.image_url}
+                  alt={project.title}
+                />
+                <div className="min-w-0 flex-1">
+                  <p className="text-xs font-medium text-[#77746F]">
+                    {project.category}
+                  </p>
+                  <h3 className="mt-1 font-display text-2xl font-semibold text-[#252525]">
+                    {project.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#5D5A55]">
+                    {project.short_description}
+                  </p>
+                </div>
+              </div>
+            ) : (
+              <>
+                <div>
+                  <p className="text-xs font-medium text-[#77746F]">
+                    {project.category}
+                  </p>
+                  <h3 className="mt-1 font-display text-2xl font-semibold text-[#252525]">
+                    {project.title}
+                  </h3>
+                </div>
+
+                <p className="text-sm leading-relaxed text-[#5D5A55]">
+                  {project.short_description}
+                </p>
+              </>
+            )}
+
+            {project.deliverables && project.deliverables.length > 0 && (
+              <ul className="space-y-1.5 border-t border-[#252525]/8 pt-4 text-sm text-[#252525]">
+                {project.deliverables.map((item) => (
+                  <li key={item} className="flex items-start gap-2">
+                    {isOngoing ? (
+                      <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#8F744C]" />
+                    ) : (
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#B69A70]" />
+                    )}
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+
+          <ProjectActions project={project} />
+        </div>
+      </article>
+    </Reveal>
+  );
+}
+
 export function FeaturedProjectsSection({ projects }: { projects: Project[] }) {
   const ordered = [...projects].sort(
     (a, b) => (a.display_order || 0) - (b.display_order || 0)
@@ -122,7 +229,9 @@ export function FeaturedProjectsSection({ projects }: { projects: Project[] }) {
   const project04 = ordered[3];
   const project05 = ordered[4];
   const project06 = ordered[5];
-  const extraProjects = ordered.slice(6);
+  const project07 = ordered[6];
+  const project08 = ordered[7];
+  const extraProjects = ordered.slice(8);
 
   return (
     <section
@@ -416,116 +525,27 @@ export function FeaturedProjectsSection({ projects }: { projects: Project[] }) {
           {(project05 || project06) && (
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
               {project05 && (
-                <Reveal delay={0.05} className="lg:col-span-6 flex">
-                  <article className="group editorial-surface editorial-surface-hover flex w-full flex-col overflow-hidden rounded-3xl">
-                    <div className="border-b border-[#252525]/8">
-                      <ProjectVisual
-                        project={project05}
-                        sizes="(max-width: 1024px) 100vw, 50vw"
-                      />
-                    </div>
-
-                    <div className="flex flex-1 flex-col justify-between p-7">
-                      <div className="space-y-4">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8F744C]">
-                            Project 05
-                          </span>
-                          <StatusBadge status={project05.status} />
-                        </div>
-
-                        <div>
-                          <p className="text-xs font-medium text-[#77746F]">
-                            {project05.category}
-                          </p>
-                          <h3 className="mt-1 font-display text-2xl font-semibold text-[#252525]">
-                            {project05.title}
-                          </h3>
-                        </div>
-
-                        <p className="text-sm leading-relaxed text-[#5D5A55]">
-                          {project05.short_description}
-                        </p>
-
-                        {project05.deliverables &&
-                          project05.deliverables.length > 0 && (
-                            <ul className="space-y-1.5 border-t border-[#252525]/8 pt-4 text-sm text-[#252525]">
-                              {project05.deliverables.map((item) => (
-                                <li
-                                  key={item}
-                                  className="flex items-start gap-2"
-                                >
-                                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#B69A70]" />
-                                  <span>{item}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          )}
-                      </div>
-
-                      <ProjectActions project={project05} />
-                    </div>
-                  </article>
-                </Reveal>
+                <PairedProjectCard project={project05} num="05" delay={0.05} />
               )}
-
               {project06 && (
-                <Reveal delay={0.08} className="lg:col-span-6 flex">
-                  <article className="group flex w-full flex-col overflow-hidden rounded-3xl border border-[#B69A70]/65 bg-white shadow-[0_18px_46px_-28px_rgba(37,37,37,0.2)] transition-all duration-300 hover:border-[#B69A70]">
-                    <div className="border-b border-[#B69A70]/25">
-                      <ProjectVisual
-                        project={project06}
-                        sizes="(max-width: 1024px) 100vw, 50vw"
-                      />
-                    </div>
-
-                    <div className="flex flex-1 flex-col justify-between p-7">
-                      <div className="space-y-4">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#8F744C]">
-                            Project 06
-                          </span>
-                          <StatusBadge status="ongoing" />
-                        </div>
-
-                        <div>
-                          <p className="text-xs font-medium text-[#77746F]">
-                            {project06.category}
-                          </p>
-                          <h3 className="mt-1 font-display text-2xl font-semibold text-[#252525]">
-                            {project06.title}
-                          </h3>
-                        </div>
-
-                        <p className="text-sm leading-relaxed text-[#5D5A55]">
-                          {project06.short_description}
-                        </p>
-
-                        {project06.deliverables &&
-                          project06.deliverables.length > 0 && (
-                            <ul className="space-y-1.5 border-t border-[#252525]/8 pt-4 text-sm text-[#252525]">
-                              {project06.deliverables.map((item) => (
-                                <li
-                                  key={item}
-                                  className="flex items-start gap-2"
-                                >
-                                  <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#8F744C]" />
-                                  <span>{item}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          )}
-                      </div>
-
-                      <ProjectActions project={project06} />
-                    </div>
-                  </article>
-                </Reveal>
+                <PairedProjectCard project={project06} num="06" delay={0.08} />
               )}
             </div>
           )}
 
-          {/* PROJECT 07 / Additional Featured Projects */}
+          {/* PROJECTS 07 & 08 — Kelson Classico & Kelson Premium */}
+          {(project07 || project08) && (
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
+              {project07 && (
+                <PairedProjectCard project={project07} num="07" delay={0.05} />
+              )}
+              {project08 && (
+                <PairedProjectCard project={project08} num="08" delay={0.08} />
+              )}
+            </div>
+          )}
+
+          {/* Additional Featured Projects (09+) */}
           {extraProjects.length === 1 && extraProjects[0] && (
             <Reveal delay={0.05}>
               <article className="group editorial-surface editorial-surface-hover overflow-hidden rounded-3xl">
@@ -541,7 +561,7 @@ export function FeaturedProjectsSection({ projects }: { projects: Project[] }) {
                     <div className="space-y-4">
                       <div className="flex items-center justify-between gap-2">
                         <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#8F744C]">
-                          Project 07
+                          Project {String(extraProjects[0].display_order || 9).padStart(2, "0")}
                         </span>
                         <StatusBadge status={extraProjects[0].status} />
                       </div>

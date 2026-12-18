@@ -6,9 +6,9 @@ import { Reveal } from "@/components/animations/Reveal";
 
 const ACTUAL_ACHIEVEMENTS = [
   {
-    count: "4",
-    label: "Website Development Projects",
-    detail: "ZaaLuxe, RaithuMithra Borewells, Rudraksha Collections, and Kelson Classico (Men's Wear)",
+    count: "3",
+    label: "Completed Website Projects",
+    detail: "ZaaLuxe, RaithuMithra Borewells, and Rudraksha Collections",
     status: "Completed",
     icon: Globe,
     tint: "bg-[#DCE8F2]/70 text-[#2C4356]",
@@ -30,9 +30,9 @@ const ACTUAL_ACHIEVEMENTS = [
     tint: "bg-[#DCE8F2]/70 text-[#2C4356]",
   },
   {
-    count: "1",
-    label: "Ongoing EV Promotion Project",
-    detail: "Kinetic EV active digital promotion and online brand visibility work",
+    count: "3",
+    label: "Ongoing Client Projects",
+    detail: "Kinetic EV digital promotion, Kelson Classico (Men's Wear), and Kelson Premium",
     status: "Ongoing",
     icon: Zap,
     tint: "bg-[#B69A70]/20 text-[#8F744C]",

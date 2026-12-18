@@ -1,12 +1,12 @@
-import type { IndustryItem, PricingTier, Project, ServiceItem, SiteSettings } from "@/types";
+import type { IndustryItem, Project, ServiceItem, SiteSettings } from "@/types";
 
 export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   id: 1,
   company_name: "MAIRAA TECHNOLOGIES",
   tagline: "Digital Studio & Engineering Company",
   company_email: process.env.NEXT_PUBLIC_COMPANY_EMAIL || "hello@mairaatechnologies.com",
-  whatsapp_number: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919000000000",
-  phone_number: process.env.NEXT_PUBLIC_COMPANY_PHONE || "+91 90000 00000",
+  whatsapp_number: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "917569375099",
+  phone_number: process.env.NEXT_PUBLIC_COMPANY_PHONE || "+91 75693 75099",
   company_address: "Tech Innovation Hub, Bengaluru, India — Serving Clients Globally",
   social_links: {
     linkedin: "https://linkedin.com",
@@ -485,9 +485,9 @@ export const DEFAULT_PROJECTS: Project[] = [
     slug: "kelsonclassico-mens-wear",
     category: "Website Development",
     short_description:
-      "Designed and developed a dedicated men's wear showcase website presenting Kelson Classico's apparel collection and brand identity.",
+      "Ongoing development of a dedicated men's wear showcase website presenting Kelson Classico's apparel collection and brand identity.",
     full_description:
-      "Mairaa Technologies built a tailored digital storefront and brand presentation for Kelson Classico (Men's Wear), showcasing its menswear collections through a structured, mobile-ready interface.",
+      "Currently underway at Mairaa Technologies: building a tailored digital storefront and brand presentation for Kelson Classico (Men's Wear), structuring its menswear collections into a mobile-ready interface.",
     image_url: "/images/projects/kelsonclassico-logo.png",
     technologies: ["Website Development", "Men's Wear Showcase", "Brand Presentation", "Mobile-Ready UI"],
     live_url: null,
@@ -495,11 +495,34 @@ export const DEFAULT_PROJECTS: Project[] = [
     is_featured: true,
     is_published: true,
     display_order: 7,
-    status: "completed",
+    status: "ongoing",
     deliverables: [
-      "Designed and developed a website for Kelson Classico (Men's Wear).",
-      "Created a clean digital showcase for its menswear collection.",
-      "Structured brand presentation and customer enquiry flow.",
+      "Designing and developing the website for Kelson Classico (Men's Wear).",
+      "Building a clean digital showcase for its menswear collection.",
+      "Structuring brand presentation and customer enquiry flow.",
+    ],
+  },
+  {
+    id: "proj-kelson-premium",
+    title: "Kelson Premium",
+    slug: "kelson-premium",
+    category: "Website Development",
+    short_description:
+      "Ongoing development of a refined digital showcase for Kelson Premium, highlighting its signature menswear collection and brand identity.",
+    full_description:
+      "Currently underway at Mairaa Technologies: crafting a tailored brand presentation and collection showcase for Kelson Premium, structuring its premium apparel offerings into a responsive, customer-ready web experience.",
+    image_url: null,
+    technologies: ["Website Development", "Brand Presentation", "Collection Showcase", "Mobile-Ready UI"],
+    live_url: null,
+    is_demo: false,
+    is_featured: true,
+    is_published: true,
+    display_order: 8,
+    status: "ongoing",
+    deliverables: [
+      "Designing and developing a digital showcase for Kelson Premium.",
+      "Presenting the premium collection with clean visual hierarchy.",
+      "Structuring brand presentation and customer enquiry flow.",
     ],
   },
 ];
@@ -640,57 +663,5 @@ export const INDUSTRIES_DATA: IndustryItem[] = [
     ],
     recommended_services: ["Web & Mobile App Development", "Branding & Creative Design", "AI & Business Automation"],
     icon_name: "Rocket",
-  },
-];
-
-export const PRICING_TIERS: PricingTier[] = [
-  {
-    id: "tier-launch",
-    name: "Launch Foundation",
-    subtitle: "Ideal for startups & growing businesses establishing a premium digital footprint.",
-    monthlyPrice: "$950",
-    projectPrice: "$1,800",
-    features: [
-      "Custom Responsive Website (Up to 8 Pages)",
-      "Modern Brand Identity & UI Design System",
-      "Technical SEO & Metadata Optimization",
-      "Contact Form + WhatsApp Enquiry Integration",
-      "Mobile & Core Web Vitals Optimization",
-      "30 Days Post-Launch Support",
-    ],
-    ctaLabel: "Start with Launch",
-  },
-  {
-    id: "tier-growth",
-    name: "Growth & Automation",
-    subtitle: "Designed for scaling companies combining software, AI workflows, and acquisition.",
-    monthlyPrice: "$2,200",
-    projectPrice: "$4,500",
-    highlighted: true,
-    features: [
-      "Full-Stack Web App / E-Commerce Platform",
-      "AI Chatbot & CRM Workflow Automation",
-      "Admin Dashboard & Supabase Database Setup",
-      "Payment Gateway or GST Billing Integration",
-      "Google & Meta Performance Funnel Setup",
-      "90 Days Priority Engineering SLA",
-    ],
-    ctaLabel: "Scale with Growth",
-  },
-  {
-    id: "tier-enterprise",
-    name: "Enterprise Transformation",
-    subtitle: "Bespoke multi-platform architecture, custom AI agents, and dedicated squads.",
-    monthlyPrice: "Custom",
-    projectPrice: "Custom",
-    features: [
-      "Custom Web + Android Mobile Applications",
-      "Multi-Branch Billing, POS & ERP Software",
-      "Private AI Agents & Deep API Orchestration",
-      "Role-Based Access Control & Audit Logging",
-      "Full Creative & Performance Retainer Option",
-      "Dedicated Architect & 24/7 SLA Support",
-    ],
-    ctaLabel: "Request Enterprise Proposal",
   },
 ];

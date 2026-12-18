@@ -42,9 +42,10 @@ export const leadSubmissionSchema = z.object({
   budget: z
     .string()
     .trim()
-    .min(2, "Please select an estimated project budget.")
     .max(80)
-    .transform(sanitizeText),
+    .transform(sanitizeText)
+    .optional()
+    .default("Not specified"),
   message: z
     .string()
     .trim()

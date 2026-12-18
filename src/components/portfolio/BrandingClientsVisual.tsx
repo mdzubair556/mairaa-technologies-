@@ -1,6 +1,82 @@
 import Image from "next/image";
 import type { Project } from "@/types";
 
+const SINGLE_BRAND_LOGO_SLUGS = new Set([
+  "splendid70-apartments",
+  "kinetic-ev-digital-promotion",
+  "kelsonclassico-mens-wear",
+  "kelson-premium",
+]);
+
+const SINGLE_BRAND_LOGO_IDS = new Set([
+  "proj-splendid70",
+  "proj-kinetic-ev",
+  "proj-kelsonclassico",
+  "proj-kelson-premium",
+]);
+
+/** Returns true for single-brand projects whose emblem logo should use the Project 04 badge sizing inline. */
+export function isSingleBrandLogoProject(project: Project): boolean {
+  const src = project.image_url || "";
+  if (src.endsWith(".svg")) return false;
+  return (
+    SINGLE_BRAND_LOGO_SLUGS.has(project.slug) ||
+    SINGLE_BRAND_LOGO_IDS.has(project.id)
+  );
+}
+
+export function BrandLogoBadge({
+  src,
+  alt,
+  fallbackText,
+  compact = false,
+  className = "",
+}: {
+  src?: string | null;
+  alt: string;
+  fallbackText?: string;
+  compact?: boolean;
+  className?: string;
+}) {
+  const sizeClass = compact ? "h-14 w-14" : "h-20 w-20 sm:h-24 sm:w-24";
+
+  if (!src) {
+    const initials =
+      fallbackText ||
+      alt
+        .split(/\s+/)
+        .filter(Boolean)
+        .slice(0, 2)
+        .map((w) => w[0]?.toUpperCase())
+        .join("");
+
+    return (
+      <div
+        aria-label={alt}
+        className={`relative flex shrink-0 items-center justify-center rounded-full border border-[#B69A70]/60 bg-[#FAF9F6] text-center font-display font-semibold tracking-wider text-[#8F744C] ring-2 ring-[#B69A70]/35 shadow-[0_10px_22px_-10px_rgba(37,37,37,0.3)] ${sizeClass} ${
+          compact ? "text-sm" : "text-lg sm:text-xl"
+        } ${className}`}
+      >
+        {initials}
+      </div>
+    );
+  }
+
+  return (
+    <div
+      className={`relative shrink-0 overflow-hidden rounded-full ring-2 ring-[#B69A70]/45 shadow-[0_10px_22px_-10px_rgba(37,37,37,0.45)] ${sizeClass} ${className}`}
+    >
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        sizes="(max-width: 768px) 80px, 112px"
+        className="object-cover"
+      />
+    </div>
+  );
+}
+
 export function BrandingClientsVisual({
   project,
   compact = false,
@@ -65,21 +141,12 @@ export function BrandingClientsVisual({
                 </span>
 
                 {brand.logo ? (
-                  <div
-                    className={`relative overflow-hidden rounded-full ring-2 ring-[#B69A70]/45 shadow-[0_10px_22px_-10px_rgba(37,37,37,0.45)] ${
-                      compact
-                        ? "mt-2 h-14 w-14"
-                        : "mt-3.5 h-20 w-20 sm:h-24 sm:w-24"
-                    }`}
-                  >
-                    <Image
-                      src={brand.logo}
-                      alt={brand.label}
-                      fill
-                      sizes="(max-width: 768px) 80px, 112px"
-                      className="object-cover"
-                    />
-                  </div>
+                  <BrandLogoBadge
+                    src={brand.logo}
+                    alt={brand.label}
+                    compact={compact}
+                    className={compact ? "mt-2" : "mt-3.5"}
+                  />
                 ) : (
                   <div
                     className={`flex items-center justify-center rounded-full border border-[#252525]/12 bg-white text-center font-semibold text-[#77746F] ${

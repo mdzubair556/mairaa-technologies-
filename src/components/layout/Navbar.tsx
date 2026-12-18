@@ -14,7 +14,6 @@ const NAV_LINKS = [
   { label: "Services", href: "/services" },
   { label: "Our Work", href: "/#our-work" },
   { label: "Industries", href: "/industries" },
-  { label: "Pricing", href: "/pricing" },
   { label: "Contact Us", href: "/contact" },
 ];
 

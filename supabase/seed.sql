@@ -23,8 +23,8 @@ VALUES (
   'MAIRAA TECHNOLOGIES',
   'We Build. We Automate. We Elevate.',
   'hello@mairaatechnologies.com',
-  '919000000000',
-  '+91 90000 00000',
+  '917569375099',
+  '+91 75693 75099',
   'Tech Innovation Hub, Bengaluru, India — Global Digital Operations',
   '{
     "linkedin": "https://linkedin.com",

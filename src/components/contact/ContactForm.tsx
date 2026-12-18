@@ -12,15 +12,6 @@ import { useEffect, useMemo, useState } from "react";
 import { buildWhatsAppUrl } from "@/lib/utils";
 import type { ServiceItem } from "@/types";
 
-const BUDGET_OPTIONS = [
-  "Under $1,500 / ₹1.2L",
-  "$1,500 – $3,500 / ₹1.2L – ₹3L",
-  "$3,500 – $7,500 / ₹3L – ₹6L",
-  "$7,500 – $15,000 / ₹6L – ₹12L",
-  "Enterprise ($15,000+ / ₹12L+)",
-  "Monthly Retainer",
-];
-
 const INPUT_CLASS =
   "mt-2 w-full rounded-xl border border-[#252525]/12 bg-[#FAF9F6] px-4 py-3 text-sm text-[#252525] placeholder-[#77746F]/70 transition-colors focus:border-[#B69A70] focus:bg-white focus:outline-none";
 
@@ -28,12 +19,10 @@ export function ContactForm({
   services,
   whatsappNumber,
   initialService = "",
-  initialBudget = "",
 }: {
   services: ServiceItem[];
   whatsappNumber: string;
   initialService?: string;
-  initialBudget?: string;
 }) {
   const [fullName, setFullName] = useState("");
   const [companyName, setCompanyName] = useState("");
@@ -42,7 +31,6 @@ export function ContactForm({
   const [serviceRequested, setServiceRequested] = useState(
     initialService || services[0]?.title || "AI & Business Automation"
   );
-  const [budget, setBudget] = useState(initialBudget || BUDGET_OPTIONS[1]);
   const [message, setMessage] = useState("");
 
   // Spam protection fields
@@ -79,7 +67,6 @@ export function ContactForm({
       return "Please enter a valid phone or WhatsApp number.";
     }
     if (!serviceRequested) return "Please select a service.";
-    if (!budget) return "Please select an estimated project budget.";
     if (message.trim().length < 10) {
       return "Please provide at least 10 characters describing your project.";
     }
@@ -112,7 +99,6 @@ export function ContactForm({
           email: email.trim(),
           phone: phone.trim(),
           service_requested: serviceRequested,
-          budget,
           message: message.trim(),
           website_url: honeypot,
           form_started_at: formStartedAt,
@@ -157,7 +143,7 @@ export function ContactForm({
     whatsappNumber,
     `Hello Mairaa Technologies, I'm ${
       fullName || "interested in a project"
-    } regarding ${serviceRequested} (Budget: ${budget}). ${
+    } regarding ${serviceRequested}. ${
       message ? `Details: ${message}` : ""
     }`
   );
@@ -237,7 +223,6 @@ export function ContactForm({
             required
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
-            placeholder="Aarav Mehta"
             className={INPUT_CLASS}
           />
         </div>
@@ -254,7 +239,6 @@ export function ContactForm({
             type="text"
             value={companyName}
             onChange={(e) => setCompanyName(e.target.value)}
-            placeholder="Atelier Commerce Pvt Ltd"
             className={INPUT_CLASS}
           />
         </div>
@@ -272,7 +256,6 @@ export function ContactForm({
             required
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="aarav@company.com"
             className={INPUT_CLASS}
           />
         </div>
@@ -290,12 +273,11 @@ export function ContactForm({
             required
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            placeholder="+91 98765 43210"
             className={INPUT_CLASS}
           />
         </div>
 
-        <div>
+        <div className="sm:col-span-2">
           <label
             htmlFor="service_requested"
             className="block text-xs font-semibold uppercase tracking-wider text-[#5D5A55]"
@@ -316,30 +298,6 @@ export function ContactForm({
             <option value="Full Digital Transformation">
               Full Digital Transformation
             </option>
-          </select>
-        </div>
-
-        <div>
-          <label
-            htmlFor="budget"
-            className="block text-xs font-semibold uppercase tracking-wider text-[#5D5A55]"
-          >
-            Project Budget *
-          </label>
-          <select
-            id="budget"
-            value={budget}
-            onChange={(e) => setBudget(e.target.value)}
-            className={INPUT_CLASS}
-          >
-            {BUDGET_OPTIONS.map((opt) => (
-              <option key={opt} value={opt}>
-                {opt}
-              </option>
-            ))}
-            {initialBudget && !BUDGET_OPTIONS.includes(initialBudget) && (
-              <option value={initialBudget}>{initialBudget}</option>
-            )}
           </select>
         </div>
       </div>

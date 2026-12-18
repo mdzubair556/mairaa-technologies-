@@ -6,7 +6,7 @@ import { Reveal } from "@/components/animations/Reveal";
 import { buildWhatsAppUrl } from "@/lib/utils";
 
 export function CTASection({
-  whatsappNumber = "919000000000",
+  whatsappNumber = "917569375099",
   companyName = "MAIRAA TECHNOLOGIES",
 }: {
   whatsappNumber?: string;
